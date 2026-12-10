@@ -3,235 +3,225 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>ORIGINAL CHIP ELECTRONICS CO., LIMITED — Independent Stock Distributor</title>
-<meta name="description" content="ORIGINAL CHIP is a Shenzhen–Hong Kong independent stock distributor of electronic components, with deep ready-to-ship inventory and direct access to Asia's IC trading market." />
+<title>ORIGINAL CHIP — Independent component distributor · Shenzhen · Hong Kong</title>
+<meta name="description" content="ORIGINAL CHIP is an independent component distributor with deep ready-to-ship inventory and direct access to Asia's IC trading market. Sourcing, stock and excess solutions." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 <style>
   :root {
-    --bg: #0a0d12;
-    --bg-2: #0d1118;
-    --card: #10161f;
-    --line: #1c2532;
-    --line-soft: #222c3b;
-    --accent: #3fd4c5;
-    --accent-soft: rgba(63, 212, 197, 0.12);
-    --text: #eef2f6;
-    --muted: #8b95a5;
-    --radius: 12px;
+    --bg: #f4f1e9;
+    --bg-2: #ece8dd;
+    --card: #faf8f1;
+    --ink: #16150f;
+    --ink-soft: #3a362c;
+    --muted: #6f6a5e;
+    --gold: #b8912f;
+    --orange: #dd7435;
+    --line: #ded8c8;
+    --dark: #16150f;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
     font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
     background: var(--bg);
-    color: var(--text);
-    line-height: 1.65;
+    color: var(--ink);
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
   }
   h1, h2, h3, h4 { font-family: "Space Grotesk", "Inter", sans-serif; letter-spacing: -0.02em; }
   a { color: inherit; text-decoration: none; }
   .container { width: min(1180px, 92%); margin: 0 auto; }
-  section { padding: 104px 0; }
-  ::selection { background: rgba(63,212,197,0.28); }
+  section { padding: 108px 0; }
+  ::selection { background: var(--gold); color: #fff; }
 
   /* ---------- Nav ---------- */
   header {
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-    background: rgba(10, 13, 18, 0.7);
-    backdrop-filter: blur(16px) saturate(140%);
-    border-bottom: 1px solid rgba(255,255,255,0.05);
+    background: rgba(244, 241, 233, 0.85);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
   }
-  .nav { display: flex; align-items: center; justify-content: space-between; height: 70px; }
-  .brand { display: flex; align-items: center; gap: 12px; }
-  .brand .logo { width: 34px; height: 34px; display: grid; place-items: center; color: var(--accent); flex-shrink: 0; }
-  .brand .word { font-family: "Space Grotesk", sans-serif; font-weight: 600; font-size: 16.5px; letter-spacing: 0.02em; line-height: 1.1; }
-  .brand .word small { display: block; font-family: "Inter", sans-serif; font-size: 9.5px; font-weight: 500; color: var(--muted); letter-spacing: 1.6px; text-transform: uppercase; }
-  .menu { display: flex; align-items: center; gap: 34px; list-style: none; }
-  .menu a { font-size: 13.5px; font-weight: 500; color: var(--muted); transition: color .2s; }
-  .menu a:hover { color: var(--text); }
-  .nav-cta {
-    font-size: 13.5px; font-weight: 600; color: var(--accent);
-    border: 1px solid rgba(63,212,197,0.35); padding: 9px 20px; border-radius: 8px;
-    transition: background .2s, color .2s;
-  }
-  .nav-cta:hover { background: var(--accent); color: #06110f; }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 11px; }
+  .brand .logo { width: 32px; height: 32px; color: var(--ink); display: grid; place-items: center; flex-shrink: 0; }
+  .brand .word { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.01em; line-height: 1.1; }
+  .brand .word small { display: block; font-family: "Inter", sans-serif; font-size: 9px; font-weight: 500; color: var(--muted); letter-spacing: 1.4px; text-transform: uppercase; }
+  .menu { display: flex; align-items: center; gap: 30px; list-style: none; }
+  .menu a { font-size: 13.5px; font-weight: 500; color: var(--ink-soft); transition: color .2s; }
+  .menu a:hover { color: var(--ink); }
+  .nav-cta { font-size: 13.5px; font-weight: 600; background: var(--ink); color: #fff; padding: 10px 20px; border-radius: 8px; transition: background .2s; }
+  .nav-cta:hover { background: var(--gold); }
   .burger { display: none; background: none; border: none; cursor: pointer; padding: 6px; }
-  .burger span { display: block; width: 22px; height: 1.6px; background: var(--text); margin: 5px 0; border-radius: 2px; transition: .3s; }
+  .burger span { display: block; width: 22px; height: 2px; background: var(--ink); margin: 5px 0; border-radius: 2px; transition: .3s; }
 
   /* ---------- Hero ---------- */
-  .hero { position: relative; min-height: 100vh; display: flex; align-items: center; padding: 150px 0 100px; overflow: hidden; }
-  #bg-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
-  .hero::after {
-    content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-    background:
-      radial-gradient(1100px 560px at 78% 8%, rgba(63,212,197,0.10), transparent 60%),
-      radial-gradient(800px 500px at 8% 70%, rgba(56,132,255,0.08), transparent 60%),
-      linear-gradient(180deg, rgba(10,13,18,0.2) 0%, rgba(10,13,18,0.0) 40%, var(--bg) 96%);
-  }
-  .hero .container { position: relative; z-index: 2; }
-  .eyebrow {
-    display: inline-flex; align-items: center; gap: 10px;
-    font-size: 12.5px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
-    color: var(--accent); margin-bottom: 28px;
-  }
-  .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--accent); opacity: 0.7; }
-  .hero h1 { font-size: clamp(38px, 6vw, 74px); line-height: 1.02; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 26px; }
-  .hero h1 .line { display: block; }
-  .hero h1 .line.accent { color: var(--accent); }
-  .hero p.sub { font-size: 17.5px; color: var(--muted); max-width: 620px; margin-bottom: 40px; font-weight: 400; }
+  .hero { position: relative; padding: 170px 0 90px; background: var(--bg); }
+  .hero .idx { font-family: "Space Grotesk", sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 34px; }
+  .hero .kicker { font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; }
+  .hero h1 { font-size: clamp(44px, 7.4vw, 92px); line-height: 0.98; font-weight: 700; letter-spacing: -0.035em; margin-bottom: 30px; }
+  .hero h1 .em { color: var(--gold); }
+  .hero p.sub { font-size: 19px; color: var(--ink-soft); max-width: 600px; margin-bottom: 40px; }
+  .hero .badges { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 36px; }
+  .chip { font-size: 13px; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink-soft); }
+  .chip b { color: var(--ink); }
   .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
   .btn {
     display: inline-flex; align-items: center; gap: 9px; font-family: "Inter", sans-serif;
-    font-weight: 600; font-size: 14.5px; padding: 14px 26px; border-radius: 9px;
-    transition: transform .18s, background .18s, border-color .18s;
+    font-weight: 600; font-size: 15px; padding: 15px 28px; border-radius: 9px; transition: transform .18s, background .18s, border-color .18s;
   }
   .btn svg { transition: transform .18s; }
-  .btn:hover svg { transform: translateX(3px); }
-  .btn-primary { background: var(--accent); color: #06110f; }
-  .btn-primary:hover { background: #55e2d5; transform: translateY(-2px); }
-  .btn-ghost { border: 1px solid var(--line-soft); color: var(--text); }
-  .btn-ghost:hover { border-color: var(--accent); transform: translateY(-2px); }
-  .hero-meta { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 56px; padding-top: 30px; border-top: 1px solid var(--line); }
-  .hero-meta .m { font-size: 13px; color: var(--muted); }
-  .hero-meta .m b { display: block; font-family: "Space Grotesk", sans-serif; font-size: 19px; font-weight: 600; color: var(--text); margin-bottom: 2px; }
+  .btn:hover svg { transform: translateX(4px); }
+  .btn-dark { background: var(--ink); color: #fff; }
+  .btn-dark:hover { background: var(--gold); }
+  .btn-line { border: 1.5px solid var(--ink); color: var(--ink); }
+  .btn-line:hover { border-color: var(--gold); color: var(--gold); }
 
-  /* ---------- Stats band ---------- */
-  .stats { padding: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--bg-2); }
-  .stats .grid { display: grid; grid-template-columns: repeat(4, 1fr); }
-  .stat { padding: 34px 30px; text-align: left; border-right: 1px solid var(--line); }
-  .stat:last-child { border-right: none; }
-  .stat .num { font-family: "Space Grotesk", sans-serif; font-size: 34px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); }
-  .stat .num em { font-style: normal; color: var(--accent); }
-  .stat .lbl { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  /* ---------- Marquee ---------- */
+  .marquee { background: var(--dark); color: #fff; overflow: hidden; padding: 16px 0; border-top: 1px solid #2a2720; border-bottom: 1px solid #2a2720; }
+  .marquee-track { display: flex; gap: 0; width: max-content; animation: scroll 34s linear infinite; }
+  .marquee-track span { font-family: "Space Grotesk", sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0.04em; padding: 0 26px; white-space: nowrap; }
+  .marquee-track span::after { content: "·"; margin-left: 52px; color: var(--gold); }
+  @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
   /* ---------- Section head ---------- */
-  .sec-head { max-width: 660px; margin-bottom: 56px; }
-  .kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px; }
-  .sec-head h2 { font-size: clamp(28px, 3.6vw, 42px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.12; margin-bottom: 16px; }
-  .sec-head p { color: var(--muted); font-size: 16px; }
+  .sec-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 18px; margin-bottom: 56px; }
+  .sec-head .no { font-family: "Space Grotesk", sans-serif; font-size: 14px; font-weight: 600; color: var(--gold); letter-spacing: 0.08em; }
+  .sec-head h2 { font-size: clamp(30px, 4.4vw, 54px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.05; flex: 1; min-width: 280px; }
+  .sec-head .lead { color: var(--muted); font-size: 16px; max-width: 380px; }
 
-  /* ---------- About ---------- */
-  .about-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 64px; align-items: start; }
-  .about-text > p { color: var(--muted); font-size: 15.5px; margin-bottom: 18px; }
-  .about-text > p b { color: var(--text); font-weight: 600; }
-  .about-list { list-style: none; margin-top: 28px; display: grid; gap: 0; }
-  .about-list li { display: flex; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); }
-  .about-list li:last-child { border-bottom: 1px solid var(--line); }
-  .about-list li .ic { width: 26px; height: 26px; color: var(--accent); flex-shrink: 0; margin-top: 2px; }
-  .about-list li b { display: block; font-size: 15px; font-weight: 600; }
-  .about-list li span { color: var(--muted); font-size: 14px; }
-  .side-panel {
-    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 30px; position: sticky; top: 100px;
-  }
-  .side-panel h3 { font-size: 17px; font-weight: 600; margin-bottom: 6px; }
-  .side-panel > p { color: var(--muted); font-size: 13.5px; margin-bottom: 20px; }
-  .tag-row { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tag { font-size: 12px; font-weight: 500; padding: 6px 13px; border-radius: 7px; background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(63,212,197,0.22); }
-
-  /* ---------- Inventory / Product lines ---------- */
-  .products { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .products .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-  .p-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 24px; transition: border-color .22s, transform .22s; }
-  .p-card:hover { border-color: rgba(63,212,197,0.4); transform: translateY(-4px); }
-  .p-card .ic { width: 44px; height: 44px; border-radius: 9px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; margin-bottom: 20px; }
-  .p-card h3 { font-size: 17px; font-weight: 600; margin-bottom: 8px; }
-  .p-card p { color: var(--muted); font-size: 13.5px; }
-  .p-card .brands { margin-top: 14px; font-size: 12px; color: var(--muted); }
-
-  /* ---------- Why us ---------- */
-  .why .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-  .w-card { display: flex; gap: 20px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; transition: border-color .22s; }
-  .w-card:hover { border-color: rgba(63,212,197,0.35); }
-  .w-card .idx { font-family: "Space Grotesk", sans-serif; font-size: 13px; font-weight: 600; color: var(--accent); letter-spacing: 0.05em; flex-shrink: 0; }
-  .w-card h3 { font-size: 18px; font-weight: 600; margin-bottom: 9px; }
-  .w-card p { color: var(--muted); font-size: 14.5px; }
-
-  /* ---------- Asia banner ---------- */
-  .asia { padding: 0 0 104px; }
-  .asia-box {
-    position: relative; overflow: hidden; border-radius: 18px;
-    border: 1px solid rgba(63,212,197,0.22);
-    background: linear-gradient(135deg, rgba(63,212,197,0.08), rgba(56,132,255,0.06));
-    padding: 56px 54px;
-  }
-  .asia-box .grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; position: relative; z-index: 2; }
-  .asia-box h2 { font-size: clamp(26px, 3.2vw, 38px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 18px; }
-  .asia-box p { color: var(--muted); font-size: 15.5px; margin-bottom: 16px; }
-  .hub { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-top: 1px solid rgba(255,255,255,0.06); }
-  .hub .pin { color: var(--accent); flex-shrink: 0; margin-top: 2px; }
-  .hub b { display: block; font-size: 15px; font-weight: 600; }
-  .hub span { color: var(--muted); font-size: 13.5px; }
+  /* ---------- Lifecycle curve ---------- */
+  .curve { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .curve h2 { font-size: clamp(28px, 3.8vw, 46px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.08; max-width: 780px; margin-bottom: 18px; }
+  .curve h2 em { font-style: normal; color: var(--gold); }
+  .curve .sub { color: var(--muted); font-size: 16px; max-width: 640px; margin-bottom: 48px; }
+  .curve-layout { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: center; }
+  .curve-chart { position: relative; }
+  .curve-chart svg { width: 100%; height: auto; display: block; }
+  .legend { display: flex; gap: 24px; margin-top: 16px; font-size: 13px; color: var(--muted); }
+  .legend .l { display: flex; align-items: center; gap: 8px; }
+  .legend .sw { width: 26px; height: 3px; border-radius: 2px; }
+  .legend .sw.g { background: var(--gold); }
+  .legend .sw.o { background: var(--orange); }
+  .stage-axis { display: flex; justify-content: space-between; margin-top: 8px; font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+  .curve-detail { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 30px 28px; min-height: 210px; }
+  .curve-detail .n { font-family: "Space Grotesk", sans-serif; font-size: 13px; font-weight: 700; color: var(--orange); letter-spacing: 0.06em; }
+  .curve-detail h3 { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; margin: 10px 0 12px; }
+  .curve-detail p { color: var(--muted); font-size: 15px; margin-bottom: 18px; }
+  .curve-detail a { font-size: 14px; font-weight: 600; color: var(--ink); border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
+  .dot { cursor: pointer; }
+  .dot circle { transition: r .15s, fill .15s; }
+  .dot:hover circle, .dot.active circle { r: 9; }
 
   /* ---------- Services ---------- */
-  .services .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-  .s-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 26px; transition: border-color .22s, transform .22s; }
-  .s-card:hover { border-color: rgba(63,212,197,0.35); transform: translateY(-4px); }
-  .s-card .num { font-family: "Space Grotesk", sans-serif; font-size: 12.5px; font-weight: 600; color: var(--accent); letter-spacing: 0.06em; }
-  .s-card h3 { font-size: 17px; font-weight: 600; margin: 12px 0 8px; }
-  .s-card p { color: var(--muted); font-size: 14px; }
+  .services .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); }
+  .svc { padding: 42px 34px 42px 0; border-bottom: 1px solid var(--line); }
+  .svc:nth-child(2), .svc:nth-child(3) { padding-left: 34px; border-left: 1px solid var(--line); }
+  .svc .no { font-family: "Space Grotesk", sans-serif; font-size: 14px; font-weight: 700; color: var(--gold); letter-spacing: 0.06em; margin-bottom: 22px; }
+  .svc h3 { font-size: 27px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 14px; }
+  .svc p { color: var(--muted); font-size: 15px; margin-bottom: 22px; }
+  .svc a { font-size: 14px; font-weight: 600; color: var(--ink); border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
+
+  /* ---------- Excess banner ---------- */
+  .excess { background: var(--dark); color: #fff; }
+  .excess .grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 60px; align-items: center; }
+  .excess .no { font-family: "Space Grotesk", sans-serif; font-size: 14px; font-weight: 600; color: var(--gold); letter-spacing: 0.08em; margin-bottom: 20px; }
+  .excess h2 { font-size: clamp(30px, 4vw, 50px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.05; margin-bottom: 20px; }
+  .excess h2 em { font-style: normal; color: var(--orange); }
+  .excess p { color: #c7c1b4; font-size: 16px; margin-bottom: 26px; max-width: 520px; }
+  .excess ul { list-style: none; display: grid; gap: 12px; margin-bottom: 30px; }
+  .excess ul li { display: flex; gap: 10px; color: #e8e3d8; font-size: 15px; }
+  .excess ul li::before { content: "→"; color: var(--orange); font-weight: 700; }
+  .excess .btn { background: var(--orange); color: #fff; }
+  .excess .btn:hover { background: #e88950; }
+  .excess-side { display: grid; gap: 0; border: 1px solid #2a2720; border-radius: 14px; overflow: hidden; }
+  .excess-side .step { display: flex; gap: 16px; align-items: center; padding: 20px 22px; border-bottom: 1px solid #2a2720; }
+  .excess-side .step:last-child { border-bottom: none; }
+  .excess-side .step .n { font-family: "Space Grotesk", sans-serif; font-size: 15px; font-weight: 700; color: var(--orange); width: 22px; flex-shrink: 0; }
+  .excess-side .step b { display: block; font-size: 15px; }
+  .excess-side .step span { font-size: 13px; color: #9a9488; }
+
+  /* ---------- Quality ---------- */
+  .quality .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .quality h2 { font-size: clamp(28px, 3.6vw, 44px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.08; margin-bottom: 20px; }
+  .quality h2 em { font-style: normal; color: var(--gold); }
+  .quality .grid > div > p { color: var(--muted); font-size: 16px; margin-bottom: 26px; max-width: 500px; }
+  .checks { list-style: none; display: grid; gap: 14px; }
+  .checks li { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-top: 1px solid var(--line); }
+  .checks li:last-child { border-bottom: 1px solid var(--line); }
+  .checks li .ic { color: var(--gold); font-weight: 700; flex-shrink: 0; }
+  .checks li b { display: block; font-size: 15px; }
+  .checks li span { color: var(--muted); font-size: 14px; }
+  .q-badges { display: grid; gap: 14px; }
+  .q-badge { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; }
+  .q-badge b { display: block; font-family: "Space Grotesk", sans-serif; font-size: 19px; font-weight: 700; }
+  .q-badge span { color: var(--muted); font-size: 13.5px; }
+
+  /* ---------- Why / Asia ---------- */
+  .why { background: var(--bg-2); border-top: 1px solid var(--line); }
+  .why .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); }
+  .w { padding: 40px 34px 40px 0; border-bottom: 1px solid var(--line); }
+  .w:nth-child(2), .w:nth-child(3) { padding-left: 34px; border-left: 1px solid var(--line); }
+  .w .no { font-family: "Space Grotesk", sans-serif; font-size: 14px; font-weight: 700; color: var(--gold); letter-spacing: 0.06em; margin-bottom: 18px; }
+  .w h3 { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 12px; }
+  .w p { color: var(--muted); font-size: 14.5px; }
 
   /* ---------- Contact ---------- */
-  .contact { background: var(--bg-2); border-top: 1px solid var(--line); }
-  .contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; }
-  .c-info { display: grid; gap: 22px; align-content: start; }
+  .contact .grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; }
+  .c-info { display: grid; gap: 24px; align-content: start; }
   .c-item { display: flex; gap: 16px; align-items: flex-start; }
-  .c-item .ic { width: 42px; height: 42px; border-radius: 9px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; flex-shrink: 0; }
+  .c-item .ic { width: 42px; height: 42px; border-radius: 9px; background: var(--card); border: 1px solid var(--line); color: var(--gold); display: grid; place-items: center; flex-shrink: 0; }
   .c-item b { display: block; font-size: 14.5px; font-weight: 600; }
   .c-item span, .c-item a { color: var(--muted); font-size: 14px; }
-  .c-item a:hover { color: var(--accent); }
-  .c-form { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 36px; }
-  .c-form h3 { font-size: 19px; font-weight: 600; margin-bottom: 6px; }
+  .c-item a:hover { color: var(--ink); }
+  .c-form { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 36px; }
+  .c-form h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
   .c-form .hint { color: var(--muted); font-size: 13.5px; margin-bottom: 26px; }
   .field { margin-bottom: 15px; }
   .field label { display: block; font-size: 12.5px; font-weight: 500; color: var(--muted); margin-bottom: 7px; }
   .field input, .field textarea, .field select {
-    width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 8px;
-    color: var(--text); padding: 12px 14px; font-size: 14px; font-family: inherit; transition: border-color .18s;
+    width: 100%; background: #fff; border: 1px solid var(--line); border-radius: 8px;
+    color: var(--ink); padding: 12px 14px; font-size: 14px; font-family: inherit; transition: border-color .18s;
   }
-  .field input:focus, .field textarea:focus, .field select:focus { outline: none; border-color: var(--accent); }
+  .field input:focus, .field textarea:focus, .field select:focus { outline: none; border-color: var(--gold); }
   .field textarea { resize: vertical; min-height: 110px; }
   .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .c-form .btn { width: 100%; justify-content: center; border: none; cursor: pointer; }
   .form-note { font-size: 12px; color: var(--muted); margin-top: 14px; text-align: center; }
 
   /* ---------- Footer ---------- */
-  footer { border-top: 1px solid var(--line); padding: 52px 0 32px; }
+  footer { background: var(--dark); color: #fff; padding: 56px 0 32px; }
   .foot { display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; }
   .foot .brand { margin-bottom: 14px; }
-  .foot p { color: var(--muted); font-size: 13px; max-width: 360px; }
-  .foot h4 { font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+  .foot .brand .logo { color: #fff; }
+  .foot .brand .word small { color: #9a9488; }
+  .foot p { color: #9a9488; font-size: 13px; max-width: 360px; }
+  .foot h4 { font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #9a9488; margin-bottom: 16px; }
   .foot ul { list-style: none; display: grid; gap: 10px; }
-  .foot ul a { color: var(--text); font-size: 13.5px; }
-  .foot ul a:hover { color: var(--accent); }
-  .foot-bottom { border-top: 1px solid var(--line); margin-top: 44px; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
-  .foot-bottom span { color: var(--muted); font-size: 12.5px; }
+  .foot ul a { color: #e8e3d8; font-size: 13.5px; }
+  .foot ul a:hover { color: var(--gold); }
+  .foot-bottom { border-top: 1px solid #2a2720; margin-top: 44px; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+  .foot-bottom span { color: #9a9488; font-size: 12.5px; }
 
   /* ---------- Reveal ---------- */
-  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1); }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1); }
   .reveal.in { opacity: 1; transform: none; }
 
   /* ---------- Responsive ---------- */
-  @media (max-width: 980px) {
-    .about-grid, .asia-box .grid, .contact-grid { grid-template-columns: 1fr; }
-    .side-panel { position: static; }
-    .products .grid { grid-template-columns: repeat(2, 1fr); }
-    .services .grid { grid-template-columns: repeat(2, 1fr); }
-    .why .grid { grid-template-columns: 1fr; }
-    .stats .grid { grid-template-columns: repeat(2, 1fr); }
-    .stat:nth-child(2) { border-right: none; }
+  @media (max-width: 940px) {
+    .curve-layout, .excess .grid, .quality .grid, .contact .grid { grid-template-columns: 1fr; }
+    .services .grid, .why .grid { grid-template-columns: 1fr; }
+    .svc, .w { padding-left: 0 !important; border-left: none !important; }
   }
   @media (max-width: 640px) {
-    .menu { display: none; flex-direction: column; position: absolute; top: 70px; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 22px; gap: 20px; }
+    .menu { display: none; flex-direction: column; position: absolute; top: 68px; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 22px; gap: 20px; }
     .menu.open { display: flex; }
     .burger { display: block; }
-    .products .grid, .services .grid { grid-template-columns: 1fr; }
     .form-row { grid-template-columns: 1fr; }
-    .hero h1 { font-size: 36px; }
-    .asia-box { padding: 40px 26px; }
+    .hero h1 { font-size: 40px; }
+    .hero { padding-top: 140px; }
   }
 </style>
 </head>
@@ -242,7 +232,7 @@
   <div class="container nav">
     <a href="#top" class="brand">
       <span class="logo">
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
           <rect x="6" y="6" width="12" height="12" rx="2.4"/>
           <rect x="10" y="10" width="4" height="4" rx="1" fill="currentColor" stroke="none"/>
           <path d="M9 2.8V6M15 2.8V6M9 18v3.2M15 18v3.2M2.8 9H6M2.8 15H6M18 9h3.2M18 15h3.2"/>
@@ -251,12 +241,12 @@
       <span class="word">ORIGINAL CHIP<small>Electronics Co., Limited</small></span>
     </a>
     <ul class="menu" id="menu">
-      <li><a href="#about">About</a></li>
-      <li><a href="#inventory">Inventory</a></li>
-      <li><a href="#why">Why Us</a></li>
+      <li><a href="#curve">Lifecycle</a></li>
       <li><a href="#services">Services</a></li>
+      <li><a href="#excess">Excess</a></li>
+      <li><a href="#quality">Quality</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a href="#contact" class="nav-cta">Request a Quote</a></li>
+      <li><a href="#contact" class="nav-cta">Get a quote</a></li>
     </ul>
     <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
@@ -264,177 +254,71 @@
 
 <!-- ===== Hero ===== -->
 <section class="hero" id="top">
-  <canvas id="bg-canvas"></canvas>
   <div class="container">
-    <span class="eyebrow">Independent Stock Distributor · Shenzhen · Hong Kong</span>
-    <h1>
-      <span class="line">Massive Spot Inventory.</span>
-      <span class="line accent">Direct Asia Market Access.</span>
-    </h1>
-    <p class="sub">Based in the heart of Asia's component trade, we hold deep ready-to-ship stock and serve a broad customer network — connecting global buyers straight into the region's fastest-moving IC market.</p>
+    <div class="idx">01 / 01 · Independent component distributor</div>
+    <div class="kicker">Stock · Sourcing · Excess</div>
+    <h1>We keep<br/>production <span class="em">stocked.</span></h1>
+    <p class="sub">Since 2018 we've helped OEM, EMS and distributors worldwide find the parts nobody else can — from deep ready-to-ship inventory in Shenzhen and Hong Kong, the heart of Asia's IC trade.</p>
+    <div class="badges">
+      <span class="chip"><b>Since 2018</b></span>
+      <span class="chip">Shenzhen · Hong Kong</span>
+      <span class="chip"><b>100%</b> traceable</span>
+    </div>
     <div class="hero-actions">
-      <a href="#contact" class="btn btn-primary">Request a Quote
+      <a href="#contact" class="btn btn-dark">Search our stock
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
-      <a href="#inventory" class="btn btn-ghost">View Inventory</a>
-    </div>
-    <div class="hero-meta">
-      <div class="m"><b>10,000+</b>In-stock SKUs</div>
-      <div class="m"><b>1,000+</b>Active customers</div>
-      <div class="m"><b>2</b>Trading hubs</div>
-      <div class="m"><b>100%</b>Traceable originals</div>
+      <a href="#services" class="btn btn-line">See what we do</a>
     </div>
   </div>
 </section>
 
-<!-- ===== Stats band ===== -->
-<div class="stats">
-  <div class="container">
-    <div class="grid">
-      <div class="stat"><div class="num">10<em>k+</em></div><div class="lbl">In-stock SKUs</div></div>
-      <div class="stat"><div class="num">1<em>k+</em></div><div class="lbl">Active customers</div></div>
-      <div class="stat"><div class="num">2</div><div class="lbl">Shenzhen &amp; Hong Kong hubs</div></div>
-      <div class="stat"><div class="num">100<em>%</em></div><div class="lbl">Traceable sourcing</div></div>
-    </div>
+<!-- ===== Marquee ===== -->
+<div class="marquee">
+  <div class="marquee-track" id="marquee">
+    <span>Stocked</span><span>Sourced</span><span>Verified</span><span>Delivered</span><span>Obsolete</span><span>EOL</span><span>Excess</span><span>Hard-to-Find</span><span>Asia Market</span><span>Traceable</span>
+    <span>Stocked</span><span>Sourced</span><span>Verified</span><span>Delivered</span><span>Obsolete</span><span>EOL</span><span>Excess</span><span>Hard-to-Find</span><span>Asia Market</span><span>Traceable</span>
   </div>
 </div>
 
-<!-- ===== About ===== -->
-<section id="about">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about-text">
-        <div class="sec-head" style="margin-bottom:24px">
-          <div class="kicker">About Us</div>
-          <h2>A stock distributor at the center of Asia's component trade</h2>
-        </div>
-        <p><b>ORIGINAL CHIP ELECTRONICS CO., LIMITED</b> (香港安芯购电子有限公司) is an independent stock distributor of semiconductors, operating from <b>Shenzhen and Hong Kong</b> — Asia's largest electronic-component trading corridor.</p>
-        <p>We maintain <b>deep, ready-to-ship inventory</b> across analog, memory, logic/FPGA and power/discrete categories, and serve an <b>extensive network of OEM, EMS and distributor customers</b>. Our position at the center of Asia's IC trade gives us direct access to both upstream supply and downstream demand — enabling fast matching, competitive pricing and dependable delivery.</p>
-        <ul class="about-list">
-          <li>
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9l9-5 9 5v10l-9 5-9-5z" transform="translate(0,-2)"/><path d="M3 9l9 5 9-5M12 14v8"/></svg></span>
-            <div><b>Deep Ready-to-Ship Stock</b><span>Substantial on-hand inventory for immediate fulfilment.</span></div>
-          </li>
-          <li>
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2V12l4 2M6.5 16.5 11 13M17.5 16.5 13 13"/></svg></span>
-            <div><b>Broad Customer Network</b><span>Fast matching between buyers and sellers across the region.</span></div>
-          </li>
-          <li>
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-            <div><b>Asia Market Access</b><span>Direct reach into Shenzhen and Hong Kong trading hubs.</span></div>
-          </li>
-          <li>
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l8 3v6c0 4.5-3.2 7.7-8 9-4.8-1.3-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-            <div><b>Verified &amp; Traceable</b><span>Original packaging, date-code checks and COC on request.</span></div>
-          </li>
-        </ul>
-      </div>
-      <div class="side-panel">
-        <h3>Our coverage</h3>
-        <p>Categories and specialities we trade every day.</p>
-        <div class="tag-row">
-          <span class="tag">Analog ICs</span>
-          <span class="tag">Memory</span>
-          <span class="tag">Logic / FPGA</span>
-          <span class="tag">Power &amp; Discrete</span>
-          <span class="tag">EOL / Obsolete</span>
-          <span class="tag">Hard-to-Find</span>
-          <span class="tag">Long Lead-Time</span>
-          <span class="tag">Automotive</span>
-          <span class="tag">Military Grade</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Inventory / Product lines ===== -->
-<section class="products" id="inventory">
+<!-- ===== Lifecycle curve ===== -->
+<section class="curve" id="curve">
   <div class="container">
     <div class="sec-head">
-      <div class="kicker">Our Inventory</div>
-      <h2>Deep, ready-to-ship stock across major categories</h2>
-      <p>We hold substantial on-hand inventory and move volume daily — so quotes are fast and lead times are short.</p>
+      <span class="no">02</span>
+      <h2>Every component has one lifecycle. We cover all of it.</h2>
+      <p class="lead">From introduction to obsolescence — and the last-time-buy spike nobody prices in time.</p>
     </div>
-    <div class="grid">
-      <div class="p-card reveal">
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg></div>
-        <h3>Analog ICs</h3>
-        <p>PMIC, LDO, DC-DC, op-amps, isolators, CAN / RS-485 transceivers and signal chain.</p>
-        <div class="brands">High stock depth on power &amp; interface parts</div>
-      </div>
-      <div class="p-card reveal">
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M4 10h16M8 6v12"/></svg></div>
-        <h3>Memory</h3>
-        <p>SDRAM, NAND Flash, EEPROM and DDR — ready for volume allocation.</p>
-        <div class="brands">Fast allocation on mainstream memory lines</div>
-      </div>
-      <div class="p-card reveal">
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M8 8h3v3H8zM13 8h3v3h-3zM8 13h3v3H8zM13 13h3v3h-3z"/></svg></div>
-        <h3>Logic &amp; Programmable</h3>
-        <p>CPLD / FPGA from Xilinx (AMD), Altera (Intel), Lattice and more.</p>
-        <div class="brands">Xilinx · Altera · Lattice</div>
-      </div>
-      <div class="p-card reveal">
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v6M12 15v6M5 7l5 5M19 7l-5 5"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg></div>
-        <h3>Power &amp; Discrete</h3>
-        <p>MOSFET, TVS, Schottky, diodes and transistors for power designs.</p>
-        <div class="brands">Broad passives &amp; discretes coverage</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Why us ===== -->
-<section class="why" id="why">
-  <div class="container">
-    <div class="sec-head">
-      <div class="kicker">Why Choose Us</div>
-      <h2>Built for fast, dependable component trade</h2>
-      <p>Four reasons global buyers and sellers choose ORIGINAL CHIP.</p>
-    </div>
-    <div class="grid">
-      <div class="w-card reveal">
-        <div class="idx">01</div>
-        <div><h3>Deep ready-to-ship stock</h3><p>We carry substantial on-hand inventory and trade volume daily, so we can fulfil quickly instead of just promising.</p></div>
-      </div>
-      <div class="w-card reveal">
-        <div class="idx">02</div>
-        <div><h3>Broad customer network</h3><p>Years of relationships with OEM, EMS and distributors across Asia and beyond give us unmatched buy-sell matching power.</p></div>
-      </div>
-      <div class="w-card reveal">
-        <div class="idx">03</div>
-        <div><h3>Direct Asia market access</h3><p>Operating from Shenzhen and Hong Kong puts us at the source of the world's most liquid IC trading market.</p></div>
-      </div>
-      <div class="w-card reveal">
-        <div class="idx">04</div>
-        <div><h3>Verified, traceable originals</h3><p>Original packaging, date-code verification and COC support mean you buy with confidence, not risk.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Asia banner ===== -->
-<section class="asia">
-  <div class="container">
-    <div class="asia-box">
-      <div class="grid">
-        <div>
-          <div class="kicker">Asia Market Access</div>
-          <h2>Your gateway to Asia's IC trading hub</h2>
-          <p>Shenzhen and Hong Kong are the world's most liquid electronic-component markets. With an office and warehouse in each hub, we move stock and match buyers at the speed the market demands.</p>
+    <div class="curve-layout">
+      <div class="curve-chart">
+        <svg viewBox="0 0 1200 460" role="img" aria-label="Component lifecycle curve">
+          <line x1="50" y1="400" x2="1170" y2="400" stroke="#c8c2b2" stroke-width="1" />
+          <!-- normal shipment volume -->
+          <path id="main-curve" d="M70,360 C150,330 170,260 230,240 C300,218 320,145 380,130 C450,113 480,95 540,95 C640,95 660,110 700,110 C770,110 780,170 810,185 C850,205 890,205 965,220 C1010,232 1020,290 1045,320 C1075,355 1100,375 1140,385"
+                fill="none" stroke="#b8912f" stroke-width="3.5" stroke-linecap="round"/>
+          <!-- last-time-buy spike -->
+          <path d="M810,185 C840,150 860,70 895,60 C925,52 940,90 965,220" fill="none" stroke="#dd7435" stroke-width="3.5" stroke-linecap="round"/>
+          <!-- dots -->
+          <g class="dot" data-i="0"><circle cx="70" cy="360" r="6" fill="#b8912f"/></g>
+          <g class="dot" data-i="1"><circle cx="230" cy="240" r="6" fill="#b8912f"/></g>
+          <g class="dot" data-i="2"><circle cx="380" cy="130" r="6" fill="#b8912f"/></g>
+          <g class="dot" data-i="3"><circle cx="540" cy="95" r="6" fill="#b8912f"/></g>
+          <g class="dot" data-i="4"><circle cx="700" cy="110" r="6" fill="#b8912f"/></g>
+          <g class="dot" data-i="5"><circle cx="810" cy="185" r="6" fill="#b8912f"/></g>
+          <g class="dot" data-i="6"><circle cx="895" cy="60" r="7" fill="#dd7435"/></g>
+          <g class="dot" data-i="7"><circle cx="965" cy="220" r="6" fill="#b8912f"/></g>
+          <g class="dot" data-i="8"><circle cx="1045" cy="320" r="6" fill="#b8912f"/></g>
+          <g class="dot" data-i="9"><circle cx="1140" cy="385" r="6" fill="#b8912f"/></g>
+        </svg>
+        <div class="legend">
+          <span class="l"><span class="sw g"></span> Normal shipment volume</span>
+          <span class="l"><span class="sw o"></span> Last-time-buy rush</span>
         </div>
-        <div>
-          <div class="hub">
-            <span class="pin"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-            <div><b>Shenzhen — Headquarters</b><span>Main trading operations and sourcing network.</span></div>
-          </div>
-          <div class="hub">
-            <span class="pin"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-            <div><b>Hong Kong — Office &amp; Warehouse</b><span>FLAT/RM A 12/F ZJ 300, 300 Lockhart Road, Wan Chai.</span></div>
-          </div>
+        <div class="stage-axis">
+          <span>Introduction</span><span>Growth</span><span>Maturity</span><span>Decline</span><span>LTB</span><span>Obsolete</span>
         </div>
       </div>
+      <div class="curve-detail" id="curve-detail"></div>
     </div>
   </div>
 </section>
@@ -443,17 +327,108 @@
 <section class="services" id="services">
   <div class="container">
     <div class="sec-head">
-      <div class="kicker">Our Services</div>
-      <h2>Full-service component supply</h2>
-      <p>From a single line item to a complete BOM — we cover the whole sourcing lifecycle.</p>
+      <span class="no">03</span>
+      <h2>Three services. One network.</h2>
+      <p class="lead">Stock, sourcing and supply-chain — one partner across the whole component lifecycle.</p>
     </div>
     <div class="grid">
-      <div class="s-card reveal"><div class="num">01</div><h3>Spot / Stock Sales</h3><p>Immediate fulfilment from our ready-to-ship inventory.</p></div>
-      <div class="s-card reveal"><div class="num">02</div><h3>BOM Kitting &amp; Quote</h3><p>Upload your BOM for a consolidated, competitive quote.</p></div>
-      <div class="s-card reveal"><div class="num">03</div><h3>EOL / Hard-to-Find</h3><p>Global search for obsolete, scarce and discontinued parts.</p></div>
-      <div class="s-card reveal"><div class="num">04</div><h3>Supply-Chain Assurance</h3><p>Long-term supply for stable, repeatable delivery.</p></div>
-      <div class="s-card reveal"><div class="num">05</div><h3>Quality &amp; Inspection</h3><p>Original-pack verification, DC checks and COC support.</p></div>
-      <div class="s-card reveal"><div class="num">06</div><h3>Excess Inventory Buyback</h3><p>Turn dormant OEM/EMS stock into working capital.</p></div>
+      <div class="svc reveal">
+        <div class="no">01</div>
+        <h3>Spot &amp; Stock Sales</h3>
+        <p>Deep ready-to-ship inventory across analog, memory, logic/FPGA and discrete — quoted fast, shipped on time.</p>
+        <a href="#contact">Explore the service →</a>
+      </div>
+      <div class="svc reveal">
+        <div class="no">02</div>
+        <h3>EOL &amp; Hard-to-Find Sourcing</h3>
+        <p>Obsolete, allocated and overpriced parts, found through a vendor-qualified network across Asia.</p>
+        <a href="#contact">Explore the service →</a>
+      </div>
+      <div class="svc reveal">
+        <div class="no">03</div>
+        <h3>Supply-Chain Consolidation</h3>
+        <p>We take over logistics, order handling and quality for your small suppliers — one approved vendor.</p>
+        <a href="#contact">Explore the service →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Excess ===== -->
+<section class="excess" id="excess">
+  <div class="container">
+    <div class="grid">
+      <div>
+        <div class="no">04 · Excess &amp; Warehousing</div>
+        <h2>Turn dead stock<br/>into <em>working capital.</em></h2>
+        <p>Buyers over-order in the last-time-buy rush. We buy, consign or manage your leftover OEM/EMS inventory — so the space and cash aren't wasted.</p>
+        <ul>
+          <li>Fair, market-based valuation — not a fire sale</li>
+          <li>Outright buy, consignment, VMI or buy-back</li>
+          <li>Discreet, professional handling of sensitive stock</li>
+        </ul>
+        <a href="#contact" class="btn">Sell your excess →</a>
+      </div>
+      <div class="excess-side">
+        <div class="step"><span class="n">1</span><div><b>Send your list</b><span>Part numbers, quantities, date codes.</span></div></div>
+        <div class="step"><span class="n">2</span><div><b>Receive an offer</b><span>Competitive quote in one business day.</span></div></div>
+        <div class="step"><span class="n">3</span><div><b>Arrange logistics</b><span>We coordinate inspection and shipment.</span></div></div>
+        <div class="step"><span class="n">4</span><div><b>Get paid</b><span>Fast settlement on agreed terms.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Quality ===== -->
+<section class="quality" id="quality">
+  <div class="container">
+    <div class="grid">
+      <div>
+        <div class="sec-head" style="margin-bottom:8px">
+          <span class="no">05</span>
+          <h2>Verified to the <em>original.</em></h2>
+        </div>
+        <p>Between the open market and your line sits a discipline of checks: original packaging, label photography, date-code verification and COC support — so every part ships traceable.</p>
+        <ul class="checks">
+          <li><span class="ic">✓</span><div><b>Original pack &amp; labels</b><span>Factory packaging and labelling verified before shipment.</span></div></li>
+          <li><span class="ic">✓</span><div><b>Date-code (DC) checks</b><span>Batch date codes cross-checked against requirements.</span></div></li>
+          <li><span class="ic">✓</span><div><b>Full traceability</b><span>Label photos and source records available on request.</span></div></li>
+          <li><span class="ic">✓</span><div><b>COC support</b><span>Certificates of conformance supplied where required.</span></div></li>
+        </ul>
+      </div>
+      <div class="q-badges">
+        <div class="q-badge"><b>Automotive</b><span>Long lead-time &amp; AEC-Q grade parts.</span></div>
+        <div class="q-badge"><b>Military / Hi-Rel</b><span>High-reliability components with traceable sources.</span></div>
+        <div class="q-badge"><b>Industrial &amp; Medtech</b><span>Stable, repeatable supply for regulated designs.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Why / Asia ===== -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="sec-head">
+      <span class="no">06</span>
+      <h2>Why ORIGINAL CHIP</h2>
+      <p class="lead">Built for fast, dependable component trade at the centre of Asia's market.</p>
+    </div>
+    <div class="grid">
+      <div class="w reveal">
+        <div class="no">01</div>
+        <h3>Deep ready-to-ship stock</h3>
+        <p>Substantial on-hand inventory and daily volume trading — we fulfil fast, not just promise.</p>
+      </div>
+      <div class="w reveal">
+        <div class="no">02</div>
+        <h3>Broad customer network</h3>
+        <p>Years of OEM, EMS and distributor relationships give unmatched buy-sell matching power.</p>
+      </div>
+      <div class="w reveal">
+        <div class="no">03</div>
+        <h3>Direct Asia market access</h3>
+        <p>Shenzhen and Hong Kong put us at the source of the world's most liquid IC market.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -462,11 +437,11 @@
 <section class="contact" id="contact">
   <div class="container">
     <div class="sec-head">
-      <div class="kicker">Contact Us</div>
-      <h2>Let's talk about your requirements</h2>
-      <p>Send a BOM or inventory request — our team responds within one business day.</p>
+      <span class="no">07</span>
+      <h2>Put us to the test.</h2>
+      <p class="lead">Send a part number, a BOM or an excess list — we come back with real numbers.</p>
     </div>
-    <div class="contact-grid">
+    <div class="grid">
       <div class="c-info">
         <div class="c-item">
           <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
@@ -490,8 +465,8 @@
         </div>
       </div>
       <form class="c-form" id="quoteForm">
-        <h3>Request a quote</h3>
-        <div class="hint">Upload your BOM or inventory request — we'll get back to you promptly.</div>
+        <h3>Get a quote</h3>
+        <div class="hint">Part numbers, BOM or excess list — we'll reply the same business day.</div>
         <div class="form-row">
           <div class="field"><label>Name *</label><input type="text" name="name" required placeholder="Your name" /></div>
           <div class="field"><label>Company</label><input type="text" name="company" placeholder="Company name" /></div>
@@ -502,7 +477,7 @@
         </div>
         <div class="field"><label>Inquiry type</label>
           <select name="type">
-            <option>Spot / Stock Order</option>
+            <option>Stock / Spot Order</option>
             <option>BOM / Component Quote</option>
             <option>EOL / Hard-to-Find Sourcing</option>
             <option>Excess Inventory Buyback</option>
@@ -510,7 +485,7 @@
           </select>
         </div>
         <div class="field"><label>Message *</label><textarea name="message" required placeholder="Part numbers, quantities, date codes, target price..."></textarea></div>
-        <button type="submit" class="btn btn-primary">Send Inquiry</button>
+        <button type="submit" class="btn btn-dark">Send inquiry</button>
         <div class="form-note">Inquiries are sent to rfq@axgmall.cn</div>
       </form>
     </div>
@@ -532,15 +507,15 @@
           </span>
           <span class="word">ORIGINAL CHIP<small>Electronics Co., Limited</small></span>
         </a>
-        <p>Independent stock distributor of electronic components. Deep ready-to-ship inventory and direct access to Asia's IC trading market.</p>
+        <p>Independent component distributor. Deep ready-to-ship inventory and direct access to Asia's IC trading market.</p>
       </div>
       <div>
         <h4>Quick Links</h4>
         <ul>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#inventory">Inventory</a></li>
-          <li><a href="#why">Why Us</a></li>
+          <li><a href="#curve">Lifecycle</a></li>
           <li><a href="#services">Services</a></li>
+          <li><a href="#excess">Excess</a></li>
+          <li><a href="#quality">Quality</a></li>
         </ul>
       </div>
       <div>
@@ -560,70 +535,38 @@
 </footer>
 
 <script>
-  // ---- Dynamic particle background ----
-  (function () {
-    const canvas = document.getElementById('bg-canvas');
-    const ctx = canvas.getContext('2d');
-    let w, h, particles = [], raf;
+  // ---- Lifecycle curve interaction ----
+  const stages = [
+    { n: '01', t: 'BOM issues?', d: 'A new design leans on components nobody has priced against the real market yet.', s: 'How sourcing helps' },
+    { n: '02', t: 'Soaring demand?', d: 'Growth-phase parts get allocated fast. Our ready stock buys you time.', s: 'How stock helps' },
+    { n: '03', t: 'Supplier overload?', d: 'Peak-volume parts pull from dozens of vendors. One partner cuts it to one.', s: 'How consolidation helps' },
+    { n: '04', t: 'Supply shortage', d: 'Even mature parts run short when demand spikes. We line up sources before your line feels it.', s: 'How sourcing helps' },
+    { n: '05', t: 'Increasing costs?', d: 'Fewer suppliers carry the part and prices creep. We check exactly where.', s: 'How sourcing helps' },
+    { n: '06', t: 'Fearing obsolescence?', d: 'An EOL notice is coming. We track last-time-buy windows before they close.', s: 'How sourcing helps' },
+    { n: '07', t: 'Last-time-buy', d: 'The final rush. Everyone places one last order before the cutoff — not organic demand, a deadline the market makes for itself.', s: 'See how we track it' },
+    { n: '08', t: 'Out of stock?', d: 'Once the window shuts, the part lives only on the open market — exactly where our network operates.', s: 'How sourcing helps' },
+    { n: '09', t: 'Got excess?', d: 'Buyers over-order in the LTB rush. We turn leftover stock back into cash.', s: 'How excess helps' },
+    { n: '10', t: 'Crowded warehouse?', d: 'Obsolete parts need spares for a decade. We buy, consign or manage them.', s: 'How excess helps' }
+  ];
 
-    function resize() {
-      w = canvas.width = canvas.offsetWidth;
-      h = canvas.height = canvas.offsetHeight;
-      const count = Math.min(110, Math.floor((w * h) / 14000));
-      particles = [];
-      for (let i = 0; i < count; i++) {
-        particles.push({
-          x: Math.random() * w,
-          y: Math.random() * h,
-          vx: (Math.random() - 0.5) * 0.35,
-          vy: (Math.random() - 0.5) * 0.35,
-          r: Math.random() * 1.4 + 0.5
-        });
-      }
-    }
+  const detail = document.getElementById('curve-detail');
+  const dots = document.querySelectorAll('.dot');
+  let active = 0;
 
-    function draw() {
-      ctx.clearRect(0, 0, w, h);
-      const linkDist = 130;
-      for (let i = 0; i < particles.length; i++) {
-        const p = particles[i];
-        p.x += p.vx; p.y += p.vy;
-        if (p.x < 0 || p.x > w) p.vx *= -1;
-        if (p.y < 0 || p.y > h) p.vy *= -1;
-        for (let j = i + 1; j < particles.length; j++) {
-          const q = particles[j];
-          const dx = p.x - q.x, dy = p.y - q.y;
-          const d = Math.hypot(dx, dy);
-          if (d < linkDist) {
-            ctx.strokeStyle = 'rgba(63, 212, 197, ' + ((1 - d / linkDist) * 0.16) + ')';
-            ctx.lineWidth = 1;
-            ctx.beginPath();
-            ctx.moveTo(p.x, p.y);
-            ctx.lineTo(q.x, q.y);
-            ctx.stroke();
-          }
-        }
-      }
-      for (const p of particles) {
-        ctx.fillStyle = 'rgba(63, 212, 197, 0.45)';
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      raf = requestAnimationFrame(draw);
-    }
+  function render(i) {
+    const s = stages[i];
+    detail.innerHTML = '<div class="n">' + s.n + ' / 10</div>' +
+      '<h3>' + s.t + '</h3>' +
+      '<p>' + s.d + '</p>' +
+      '<a href="#contact">' + s.s + ' →</a>';
+    dots.forEach((d, idx) => d.classList.toggle('active', idx === i));
+  }
 
-    window.addEventListener('resize', () => { cancelAnimationFrame(raf); resize(); draw(); });
-    resize();
-    draw();
-
-    // subtle cursor interaction
-    let mx = -999, my = -999;
-    canvas.parentElement.addEventListener('mousemove', (e) => {
-      const r = canvas.getBoundingClientRect();
-      mx = e.clientX - r.left; my = e.clientY - r.top;
-    });
-  })();
+  dots.forEach((d) => {
+    d.addEventListener('mouseenter', () => render(parseInt(d.dataset.i)));
+    d.addEventListener('click', () => render(parseInt(d.dataset.i)));
+  });
+  render(0);
 
   // ---- Mobile menu ----
   const burger = document.getElementById('burger');
