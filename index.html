@@ -46,7 +46,7 @@
   }
   .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
   .brand { display: flex; align-items: center; gap: 11px; }
-  .brand .logo { width: 32px; height: 32px; color: var(--ink); display: grid; place-items: center; flex-shrink: 0; }
+  .brand .logo { width: 36px; height: 36px; object-fit: contain; flex-shrink: 0; }
   .brand .word { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.01em; line-height: 1.1; }
   .brand .word small { display: block; font-family: "Inter", sans-serif; font-size: 9px; font-weight: 500; color: var(--muted); letter-spacing: 1.4px; text-transform: uppercase; }
   .menu { display: flex; align-items: center; gap: 30px; list-style: none; }
@@ -195,7 +195,7 @@
   footer { background: var(--dark); color: #fff; padding: 56px 0 32px; }
   .foot { display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; }
   .foot .brand { margin-bottom: 14px; }
-  .foot .brand .logo { color: #fff; }
+  .foot .brand .logo { filter: invert(1); }
   .foot .brand .word small { color: #9a9488; }
   .foot p { color: #9a9488; font-size: 13px; max-width: 360px; }
   .foot h4 { font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #9a9488; margin-bottom: 16px; }
@@ -231,13 +231,7 @@
 <header>
   <div class="container nav">
     <a href="#top" class="brand">
-      <span class="logo">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
-          <rect x="6" y="6" width="12" height="12" rx="2.4"/>
-          <rect x="10" y="10" width="4" height="4" rx="1" fill="currentColor" stroke="none"/>
-          <path d="M9 2.8V6M15 2.8V6M9 18v3.2M15 18v3.2M2.8 9H6M2.8 15H6M18 9h3.2M18 15h3.2"/>
-        </svg>
-      </span>
+      <img class="logo" src="logo.svg" alt="ORIGINAL CHIP ELECTRONICS">
       <span class="word">ORIGINAL CHIP<small>Electronics Co., Limited</small></span>
     </a>
     <ul class="menu" id="menu">
@@ -498,13 +492,7 @@
     <div class="foot">
       <div>
         <a href="#top" class="brand">
-          <span class="logo">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
-              <rect x="6" y="6" width="12" height="12" rx="2.4"/>
-              <rect x="10" y="10" width="4" height="4" rx="1" fill="currentColor" stroke="none"/>
-              <path d="M9 2.8V6M15 2.8V6M9 18v3.2M15 18v3.2M2.8 9H6M2.8 15H6M18 9h3.2M18 15h3.2"/>
-            </svg>
-          </span>
+          <img class="logo" src="logo.svg" alt="ORIGINAL CHIP ELECTRONICS">
           <span class="word">ORIGINAL CHIP<small>Electronics Co., Limited</small></span>
         </a>
         <p>Independent component distributor. Deep ready-to-ship inventory and direct access to Asia's IC trading market.</p>
