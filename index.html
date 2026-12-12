@@ -243,6 +243,71 @@
   .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1); }
   .reveal.in { opacity: 1; transform: none; }
 
+  /* ---------- Liquid glass (Terranova elements) ---------- */
+  .glass-defs { position: absolute; width: 0; height: 0; pointer-events: none; }
+
+  /* refractive edge sheen on glass cards (painted under the text) */
+  .excess-side, .c-form, .q-badge, .meta { position: relative; z-index: 0; }
+  .excess-side::before, .c-form::before, .q-badge::before, .meta::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+    background:
+      radial-gradient(120% 90% at 12% 0%, rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0) 55%),
+      radial-gradient(100% 80% at 100% 100%, rgba(184, 145, 47, 0.20), rgba(184, 145, 47, 0) 60%);
+    filter: url(#liquid-glass-refraction);
+    opacity: .5;
+  }
+
+  /* chamfered cut-corner primary button */
+  .chamfer {
+    position: relative; border: 0;
+    clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+    box-shadow: none;
+    filter: drop-shadow(0 10px 22px rgba(22, 21, 15, 0.30));
+  }
+  .chamfer:hover { box-shadow: none; filter: drop-shadow(0 14px 30px rgba(184, 145, 47, 0.45)); }
+  .chamfer::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0) 46%); }
+
+  /* vertical rules (desktop only) */
+  .rule { position: absolute; top: 0; bottom: 0; display: none; flex-direction: column; align-items: center; pointer-events: none; }
+  .rule--left { left: 1.25rem; }
+  .rule--right { right: 1.25rem; }
+  .rule__seg { width: 1px; background: rgba(184, 145, 47, 0.28); }
+  .rule__seg--end { height: 15%; }
+  .rule__seg--mid { flex: 1 1 0%; }
+  .rule__plus { font-size: 0.7rem; line-height: 1; color: rgba(184, 145, 47, 0.5); padding: 0.25rem 0; }
+
+  /* fullscreen slide-in drawer */
+  .drawer { position: fixed; inset: 0; z-index: 120; visibility: hidden; pointer-events: none; transition: visibility 0s linear 500ms; }
+  .drawer.is-open { visibility: visible; pointer-events: auto; transition-delay: 0s; }
+  .drawer__backdrop { position: absolute; inset: 0; background: rgba(22, 21, 15, 0.35); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); opacity: 0; transition: opacity 500ms; }
+  .drawer.is-open .drawer__backdrop { opacity: 1; }
+  .drawer__panel { position: absolute; top: 0; left: 0; display: flex; flex-direction: column; width: 100%; height: 100%; padding: 1.5rem 2rem; background: var(--bg); transform: translateX(-100%); transition: transform 500ms cubic-bezier(0.16, 1, 0.3, 1); }
+  .drawer.is-open .drawer__panel { transform: translateX(0); }
+  .drawer__close { display: inline-flex; align-items: center; gap: 0.625rem; align-self: flex-start; margin-bottom: 3rem; background: none; border: 0; font: inherit; font-size: 0.875rem; color: var(--ink); cursor: pointer; transition: opacity 300ms; }
+  .drawer__close:hover { opacity: 0.6; }
+  .drawer__nav { display: flex; flex-direction: column; }
+  .drawer__link { display: flex; align-items: center; justify-content: space-between; padding: 1rem 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; opacity: 0; transform: translateY(20px); transition: opacity 500ms, transform 500ms; }
+  .drawer__linkText { font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; font-family: "Space Grotesk", sans-serif; transition: transform 300ms; }
+  .drawer__link:hover .drawer__linkText { transform: translateX(8px); }
+  .drawer__arrow { opacity: 0; transform: translateX(8px); color: var(--gold); transition: opacity 300ms, transform 300ms; }
+  .drawer__link:hover .drawer__arrow { opacity: 1; transform: translateX(0); }
+  .drawer.is-open .drawer__link { opacity: 1; transform: translateY(0); }
+  .drawer.is-open .drawer__link:nth-child(1) { transition-delay: 150ms; }
+  .drawer.is-open .drawer__link:nth-child(2) { transition-delay: 225ms; }
+  .drawer.is-open .drawer__link:nth-child(3) { transition-delay: 300ms; }
+  .drawer.is-open .drawer__link:nth-child(4) { transition-delay: 375ms; }
+  .drawer.is-open .drawer__link:nth-child(5) { transition-delay: 450ms; }
+  .drawer.is-open .drawer__link:nth-child(6) { transition-delay: 525ms; }
+  .drawer__foot { margin-top: auto; padding: 1.5rem 0 2rem; border-top: 1px solid var(--line); opacity: 0; transform: translateY(20px); transition: opacity 500ms, transform 500ms; }
+  .drawer.is-open .drawer__foot { opacity: 1; transform: translateY(0); transition-delay: 600ms; }
+  .drawer__footLabel { display: block; margin-bottom: 0.75rem; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+  .drawer__mail { font-size: 0.875rem; color: var(--ink-soft); text-decoration: none; transition: color 300ms; }
+  .drawer__mail:hover { color: var(--gold); }
+  .drawer .icon { flex: none; }
+  @media (min-width: 640px) { .drawer__panel { width: 400px; padding: 1.5rem 2.5rem; } .drawer__linkText { font-size: 1.875rem; } }
+  @media (min-width: 768px) { .rule { display: flex; } }
+
   /* ---------- Responsive ---------- */
   @media (max-width: 940px) {
     .about-grid, .excess .grid, .quality .grid, .contact .grid { grid-template-columns: 1fr; }
@@ -250,8 +315,7 @@
     .svc, .w { padding-left: 0 !important; border-left: none !important; }
   }
   @media (max-width: 640px) {
-    .menu { display: none; flex-direction: column; position: absolute; top: 68px; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 22px; gap: 20px; }
-    .menu.open { display: flex; }
+    .menu { display: none; }
     .burger { display: block; }
     .form-row { grid-template-columns: 1fr; }
     .hero { padding-top: 130px; }
@@ -259,6 +323,45 @@
 </style>
 </head>
 <body>
+
+<!-- Liquid-glass refractive filter (edge chromatic dispersion) -->
+<svg class="glass-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="liquid-glass-refraction" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.015" numOctaves="3" result="noise" />
+      <feColorMatrix in="SourceAlpha" type="matrix" result="boosted_alpha"
+        values="0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 100 0" />
+      <feGaussianBlur in="boosted_alpha" stdDeviation="30" result="blurred_alpha" />
+      <feComponentTransfer in="blurred_alpha" result="edge_mask">
+        <feFuncA type="linear" slope="-1.3" intercept="1" />
+      </feComponentTransfer>
+      <feComposite in="noise" in2="edge_mask" operator="arithmetic" k1="1" k2="0" k3="0" k4="0" result="masked_noise" />
+      <feDisplacementMap in="SourceGraphic" in2="masked_noise" scale="34" xChannelSelector="R" yChannelSelector="G" result="red_displaced" />
+      <feColorMatrix in="red_displaced" type="matrix" result="red"
+        values="1 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 1 0" />
+      <feDisplacementMap in="SourceGraphic" in2="masked_noise" scale="30" xChannelSelector="R" yChannelSelector="G" result="green_displaced" />
+      <feColorMatrix in="green_displaced" type="matrix" result="green"
+        values="0 0 0 0 0
+                0 1 0 0 0
+                0 0 0 0 0
+                0 0 0 1 0" />
+      <feDisplacementMap in="SourceGraphic" in2="masked_noise" scale="26" xChannelSelector="R" yChannelSelector="G" result="blue_displaced" />
+      <feColorMatrix in="blue_displaced" type="matrix" result="blue"
+        values="0 0 0 0 0
+                0 0 0 0 0
+                0 0 1 0 0
+                0 0 0 1 0" />
+      <feBlend in="red" in2="green" mode="screen" result="rg" />
+      <feBlend in="rg" in2="blue" mode="screen" result="chromatic_dispersion" />
+    </filter>
+  </defs>
+</svg>
 
 <!-- ===== Nav ===== -->
 <header>
@@ -276,12 +379,37 @@
       <li><a href="#contact" class="nav-cta" data-en="Get a quote" data-zh="获取报价">Get a quote</a></li>
     </ul>
     <button class="lang" id="langBtn" aria-label="Switch language">中文</button>
-    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
   </div>
 </header>
 
+<!-- ===== Fullscreen slide-in menu ===== -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__backdrop" data-drawer-close></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="drawer__close" id="drawerClose" aria-label="Close">
+      <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      <span data-en="Close" data-zh="关闭">Close</span>
+    </button>
+    <nav class="drawer__nav">
+      <a class="drawer__link" href="#about"><span class="drawer__linkText" data-en="About Us" data-zh="关于我们">About Us</span><svg class="drawer__arrow icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="drawer__link" href="#services"><span class="drawer__linkText" data-en="Services" data-zh="服务">Services</span><svg class="drawer__arrow icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="drawer__link" href="#excess"><span class="drawer__linkText" data-en="Excess" data-zh="呆滞料">Excess</span><svg class="drawer__arrow icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="drawer__link" href="#quality"><span class="drawer__linkText" data-en="Quality" data-zh="质量">Quality</span><svg class="drawer__arrow icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="drawer__link" href="#contact"><span class="drawer__linkText" data-en="Contact" data-zh="联系我们">Contact</span><svg class="drawer__arrow icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="drawer__link" href="#contact"><span class="drawer__linkText" data-en="Get a quote" data-zh="获取报价">Get a quote</span><svg class="drawer__arrow icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </nav>
+    <div class="drawer__foot">
+      <span class="drawer__footLabel" data-en="Get in touch" data-zh="联系我们">Get in touch</span>
+      <a class="drawer__mail" href="mailto:roxanne@originalchip-electronics.com">roxanne@originalchip-electronics.com</a>
+    </div>
+  </div>
+</div>
+
 <!-- ===== Hero ===== -->
 <section class="hero" id="top">
+  <div class="rule rule--left" aria-hidden="true"><span class="rule__seg rule__seg--end"></span><span class="rule__plus">+</span><span class="rule__seg rule__seg--mid"></span><span class="rule__plus">+</span><span class="rule__seg rule__seg--end"></span></div>
+  <div class="rule rule--right" aria-hidden="true"><span class="rule__seg rule__seg--end"></span><span class="rule__plus">+</span><span class="rule__seg rule__seg--mid"></span><span class="rule__plus">+</span><span class="rule__seg rule__seg--end"></span></div>
   <div class="container">
     <div class="hero-logo" id="heroLogo">
       <img src="logo.svg" alt="ORIGINAL CHIP ELECTRONICS">
@@ -294,7 +422,7 @@
       <span class="chip" data-en-html="<b>100%</b> traceable" data-zh-html="<b>100%</b> 可追溯"><b>100%</b> traceable</span>
     </div>
     <div class="hero-actions">
-      <a href="#contact" class="btn btn-dark"><span data-en="Search our stock" data-zh="查询现货">Search our stock</span>
+      <a href="#contact" class="btn btn-dark chamfer"><span data-en="Search our stock" data-zh="查询现货">Search our stock</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
       <a href="#services" class="btn btn-line" data-en="See what we do" data-zh="了解我们的服务">See what we do</a>
@@ -614,11 +742,26 @@
     setTimeout(showLogo, 150);
   }
 
-  // ---- Mobile menu ----
+  // ---- Fullscreen slide-in drawer ----
   const burger = document.getElementById('burger');
-  const menu = document.getElementById('menu');
-  burger.addEventListener('click', () => menu.classList.toggle('open'));
-  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+  const drawer = document.getElementById('drawer');
+  const drawerClose = document.getElementById('drawerClose');
+
+  function setDrawer(open) {
+    drawer.classList.toggle('is-open', open);
+    drawer.setAttribute('aria-hidden', String(!open));
+    burger.setAttribute('aria-expanded', String(open));
+    const target = open ? drawerClose : burger;
+    if (target) target.focus({ preventScroll: true });
+  }
+
+  burger.addEventListener('click', () => setDrawer(true));
+  drawerClose.addEventListener('click', () => setDrawer(false));
+  drawer.querySelectorAll('[data-drawer-close]').forEach(el => el.addEventListener('click', () => setDrawer(false)));
+  drawer.querySelectorAll('.drawer__link').forEach(a => a.addEventListener('click', () => setDrawer(false)));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && drawer.classList.contains('is-open')) setDrawer(false);
+  });
 
   // ---- Reveal on scroll ----
   const obs = new IntersectionObserver((entries) => {
